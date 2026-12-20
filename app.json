@@ -1,17 +1,29 @@
 {
   "expo": {
-    "name": "PasswordManager",
+    "name": "SafeKeepr",
     "slug": "PasswordManager",
     "version": "1.0.0",
     "orientation": "portrait",
+    "scheme": "safekeep",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
+      "bundleIdentifier": "com.safekeepr.passwordmanager",
+      "entitlements": {
+        "com.apple.security.application-groups": [
+          "group.com.safekeepr.passwordmanager"
+        ],
+        "keychain-access-groups": [
+          "$(AppIdentifierPrefix)group.com.safekeepr.passwordmanager"
+        ],
+        "com.apple.developer.authentication-services.autofill-credential-provider": true
+      },
       "supportsTablet": true
     },
     "android": {
+      "package": "com.safekeepr.passwordmanager",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#0A192F",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -20,6 +32,28 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-font",
+      "expo-secure-store",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Allow SafeKeepr to use Face ID to unlock your vault."
+        }
+      ],
+      "expo-sharing",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0A192F",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 260,
+          "resizeMode": "contain"
+        }
+      ],
+      "expo-web-browser",
+      "@bacons/apple-targets"
+    ]
   }
 }

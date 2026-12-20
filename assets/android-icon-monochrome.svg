@@ -1,0 +1,10 @@
+<svg width="1024" height="1024" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path
+    fill="#FFFFFF"
+    fill-rule="evenodd"
+    d="M246 110 L366 156.4 V252.4 C366 324.4 315.6 388.8 246 410 C176.4 388.8 126 324.4 126 252.4 V156.4 Z
+       M246 198 A28 28 0 1 1 246 254 A28 28 0 1 1 246 198 Z
+       M234 254 H258 V304 A12 12 0 0 1 234 304 Z"
+    transform="translate(-64, -64) scale(1.25) translate(10, 10)"
+  />
+</svg>

@@ -1,0 +1,23 @@
+<svg width="600" height="800" viewBox="0 0 300 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shield" x1="120" y1="120" x2="392" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+  </defs>
+  <rect width="300" height="400" fill="#0A192F" />
+  <g transform="translate(9, 0) scale(0.55)">
+    <g transform="translate(10, 10)">
+      <path d="M246 110 L366 156.4 V252.4 C366 324.4 315.6 388.8 246 410 C176.4 388.8 126 324.4 126 252.4 V156.4 Z" fill="url(#shield)" />
+      <path d="M246 136 L340 180 V252.4 C340 311 298.8 363.4 246 380 C193.2 363.4 152 311 152 252.4 V180 Z" fill="#0A192F" />
+      <circle cx="246" cy="226" r="28" fill="#3B82F6" />
+      <path d="M246 254 V316" stroke="#3B82F6" stroke-width="24" stroke-linecap="round" />
+    </g>
+  </g>
+  <text x="150" y="270" text-anchor="middle" font-size="32" font-weight="700" fill="#FFFFFF" font-family="Arial, sans-serif">
+    Safe<tspan fill="#3B82F6">Kêêpr</tspan>
+  </text>
+  <text x="150" y="295" text-anchor="middle" font-size="10" font-weight="700" fill="#64748B" letter-spacing="4" font-family="Arial, sans-serif">
+    YOUR SECURE DIGITAL VAULT
+  </text>
+</svg>

@@ -39,3 +39,7 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# local module android build artifacts
+.gradle/
+modules/*/android/build/
